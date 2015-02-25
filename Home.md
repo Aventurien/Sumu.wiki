@@ -1,1 +1,1 @@
-Welcome to the Sumu wiki!
+[Regeln](https://github.com/Aventurien/Sumu/wiki/Regeln)
